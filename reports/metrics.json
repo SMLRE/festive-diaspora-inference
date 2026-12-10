@@ -1,0 +1,123 @@
+{
+  "season_funnel": [
+    {
+      "customers": 20000,
+      "season": "2022/23",
+      "in_nigeria_in_person": 19266,
+      "visitors": 1577.0,
+      "diaspora_visits": 269.0
+    },
+    {
+      "customers": 20000,
+      "season": "2023/24",
+      "in_nigeria_in_person": 19329,
+      "visitors": 1589.0,
+      "diaspora_visits": 304.0
+    },
+    {
+      "customers": 20000,
+      "season": "2024/25",
+      "in_nigeria_in_person": 19354,
+      "visitors": 1526.0,
+      "diaspora_visits": 307.0
+    },
+    {
+      "customers": 20000,
+      "season": "2025/26",
+      "in_nigeria_in_person": 19358,
+      "visitors": 1622.0,
+      "diaspora_visits": 325.0
+    }
+  ],
+  "typical_season": {
+    "in_nigeria_in_person": 19327,
+    "visitors": 1578,
+    "diaspora_visits": 301
+  },
+  "customer_funnel": {
+    "profiled": 3049,
+    "repeat_visitors": 1960,
+    "regular_diaspora": 383,
+    "regular_diaspora_lagos": 206,
+    "regular_festive": 1577,
+    "regular_festive_lagos": 563,
+    "one_off_diaspora": 249,
+    "visited_once": 1089,
+    "regular_diaspora_no_foreign_phone": 243,
+    "customers": 20000
+  },
+  "customer_types": {
+    "REGULAR_FESTIVE_VISITOR": 1577,
+    "ONE_OFF_FESTIVE_VISITOR": 840,
+    "REGULAR_DIASPORA_VISITOR": 383,
+    "ONE_OFF_DIASPORA_VISITOR": 249
+  },
+  "confidence_mix": {
+    "LOW": 2701,
+    "MEDIUM": 308,
+    "HIGH": 40
+  },
+  "top_score": 85,
+  "arrival_weeks_regular_diaspora": [
+    {
+      "week_start": "01 Nov",
+      "customers": 37
+    },
+    {
+      "week_start": "08 Nov",
+      "customers": 40
+    },
+    {
+      "week_start": "15 Nov",
+      "customers": 38
+    },
+    {
+      "week_start": "22 Nov",
+      "customers": 46
+    },
+    {
+      "week_start": "29 Nov",
+      "customers": 64
+    },
+    {
+      "week_start": "06 Dec",
+      "customers": 52
+    },
+    {
+      "week_start": "13 Dec",
+      "customers": 47
+    },
+    {
+      "week_start": "20 Dec",
+      "customers": 19
+    },
+    {
+      "week_start": "27 Dec",
+      "customers": 25
+    },
+    {
+      "week_start": "03 Jan",
+      "customers": 11
+    },
+    {
+      "week_start": "10 Jan",
+      "customers": 3
+    },
+    {
+      "week_start": "17 Jan",
+      "customers": 1
+    }
+  ],
+  "share_regular_diaspora_no_foreign_phone": 0.6345,
+  "synthetic_vs_truth": {
+    "true_regular_diaspora": 482,
+    "behavioural_precision": 0.843,
+    "behavioural_recall": 0.67,
+    "static_records_recall": 0.328,
+    "static_records_precision": 0.903,
+    "recall_excluding_no_evidence": 1.0,
+    "no_evidence_share_of_target": 0.332,
+    "residents_flagged_regular_diaspora": 1,
+    "low_engagement_flagged_regular_diaspora": 59
+  }
+}
